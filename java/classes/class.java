@@ -1,13 +1,12 @@
+package classes;
 
 import java.util.Scanner;
 
-package classes;
-
-public class class {
+ class  student {
 
  
 
-   public functions() {
+   public student() {
    }
 
    public static int calculatemult(int var0, int var1) {
