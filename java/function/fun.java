@@ -3,14 +3,14 @@ public class fun {
 
     
    
-     static void name(int a, int b){
+     static void nae(int a, int b){
         System.out.println(a+b);
      }
    
     
-    public static void main(String[]args){
-        System.out.print("print of two number=");
-        name(3,2);
+    public static void ain(String[]args){
+        System.out.print("print of two nuber=");
+        nae(3,2);
 
         
        
@@ -18,15 +18,15 @@ public class fun {
 
     
 
-    // public static void printMyName(String name ){
-    //     System.out.println(name);
+    // public static void printyNae(String nae ){
+    //     Syste.out.println(nae);
     //     return ;
     // }
-    // public static void main(String args[]){
-    //  Scanner sc = new Scanner (System.in);
-    //  String name = sc . next();
+    // public static void ain(String args[]){
+    //  Scanner sc = new Scanner (Syste.in);
+    //  String nae = sc . next();
      
-    //  printMyName(name);//function ko declear kiya
+    //  printyNae(nae);//function ko declear kiya
      
     // }
 
@@ -34,31 +34,31 @@ public class fun {
     
 
 
-    // public static int calculateSum(int a, int b ){
-    //     int sum = a+b;
-    //     return sum ;
+    // public static int calculateSu(int a, int b ){
+    //     int su = a+b;
+    //     return su ;
     // }
-    // public static void main(String args[]){
-    //  Scanner sc = new Scanner (System.in);
+    // public static void ain(String args[]){
+    //  Scanner sc = new Scanner (Syste.in);
     //  int a= sc.nextInt();
     //  int b= sc.nextInt();
 
-    //  int sum =calculateSum(a,b);
-    //  System.out.println("sum of to number:" +sum);
+    //  int su =calculateSu(a,b);
+    //  Syste.out.println("su of to nuber:" +su);
      
 
 
-    //  public static int calculatemult(int a, int b ){
-    //     int mult = a*b;
-    //     return mult ;
+    //  public static int calculateult(int a, int b ){
+    //     int ult = a*b;
+    //     return ult ;
     // }
-    // public static void main(String args[]){
-    //  Scanner sc = new Scanner (System.in);
+    // public static void ain(String args[]){
+    //  Scanner sc = new Scanner (Syste.in);
     //  int a= sc.nextInt();
     //  int b= sc.nextInt();
 
-    //  int mult =calculatemult(a,b);
-    //  System.out.println(mult);
+    //  int ult =calculateult(a,b);
+    //  Syste.out.println(ult);
      
     // }
     
@@ -70,14 +70,14 @@ public class fun {
     //     for(int i=n; i>=1; i--){
     //         Factorial = Factorial * i;
     //     }
-    //         System.out.println(Factorial);
+    //         Syste.out.println(Factorial);
     //         return ;
             
 
     // }    
 
-    //     public static void main(String args[]){
-    //     Scanner sc = new Scanner (System.in);
+    //     public static void ain(String args[]){
+    //     Scanner sc = new Scanner (Syste.in);
     //     int n= sc.nextInt();
 
     //     printFactorial(n);
@@ -88,20 +88,20 @@ public class fun {
    
 
 
-    // Scanner sc=new Scanner(System.in);
+    // Scanner sc=new Scanner(Syste.in);
     // int a=sc.nextInt();
-    // System.out.println(age);
+    // Syste.out.println(age);
 
 //     public class practice {
 //    public practice() {
 //    }
 
-//    public static void main(String[] var0) {
-//       Scanner var1 = new Scanner(System.in);
+//    public static void ain(String[] var0) {
+//       Scanner var1 = new Scanner(Syste.in);
 //       int var2 = var1.nextInt();
 //       int var3 = var1.nextInt();
-//       System.out.print("sum=");
-//       System.out.println(var2 + var3);
+//       Syste.out.print("su=");
+//       Syste.out.println(var2 + var3);
 //    }
 // }
 

@@ -1,38 +1,30 @@
 #include <iostream>
 using namespace std;
-
-int main() 
-{
-    drv3 obj;
-   
-   obj.a=10;
-   obj.b=20;
-   obj.c=30;
-
-   obj.d=obj.a+obj.b+obj.c;
-   cout<<"sum is "<<obj.d<<endl;
-
-   return 0;
-    
-}
-
 class base
 {
 public:
-    int a ;
+    void show()
+    {
+        cout << "in show of base" << endl;
+    }
 };
-class  drv1:virtual public base
+class drv : public base
 {
-    public:
-    int b;
+public:
+    void show()
+    {
+        cout << "in show of dev" << endl;
+    }
 };
-class drv2:virtual public base
+
+int main()
 {
-    public:
-    int c;
-};
-class drv3:public drv1, public drv2
-{
-    public:
-    int d;
-};
+    base *p;
+    base b1;
+    base d1;
+    p = &b1;
+    p->show();
+    p = &d1;
+    p->show();
+    return 0;
+}

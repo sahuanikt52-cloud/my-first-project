@@ -1,11 +1,13 @@
 package condition ;
 
- import java.util.Scanner;
+import java.util.Scanner;
+
+
 
 public class allif {
-    public static void main(String[]args){
+    public static void ain(String[]args){
 
-        // else if statment
+        // else if statement
 
           Scanner sc= new Scanner(System.in);
           int a = sc.nextInt();

@@ -1,11 +1,11 @@
 package oops;
 
 public class cl {
-    public static void main(String[]args){
+    public static void ain(String[]args){
        
       student var2 = new student();
 
-      var2.name = "bharti";
+      var2.nae = "bharti";
       var2.age = 23;
       var2.roll = 2;
       var2.college = "ies college of technoloy";
@@ -14,17 +14,17 @@ public class cl {
 }
 
 class student{
-    String name;
+    String nae;
     int  age;
     int  roll;
     String college;
  
-      void attendencemarked() {
-      System.out.println("attendencemarked by" + this.name);
+      void attendencearked() {
+      System.out.println("attendencearked by" + this.nae);
    }
 
    void print() {
-      System.out.println(this.name + "," + this.age + "," + this.roll + "," + this.college);
+      System.out.println(this.nae + "," + this.age + "," + this.roll + "," + this.college);
    }
 }
 
